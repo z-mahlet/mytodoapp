@@ -1,4 +1,4 @@
-FROM ruby:4.0.9-slim
+FROM ruby:4.0.10-slim
 
 RUN apt-get update -y && apt-get install -y build-essential nodejs git libpq-dev postgresql-client
 WORKDIR /app

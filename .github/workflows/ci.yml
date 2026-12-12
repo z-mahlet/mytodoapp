@@ -50,6 +50,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - *checkout
-      - *scan-ruby
+      - *setup-ruby
       - name: Scan for Vulnerabilities
         run: bin/brakeman --no-pager
