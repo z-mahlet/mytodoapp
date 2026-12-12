@@ -1,0 +1,7 @@
+Developer - PR - github actions - push image - GHCR - server pulls image - web container - db container
+                                - deploy - EC2 server, Ubuntu, docker
+                                                - kamal proxy - web container - db container
+
+dockerfile.prod
+docker entry point
+deploy.yml
